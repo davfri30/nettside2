@@ -1,0 +1,41 @@
+main{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+img{
+    width: 30vw;
+    border-radius: 50%;
+}
+
+@media (768px <= width <= 1024px){
+    img{
+        width: 60vw;
+    }
+    h1{
+        display: none;
+    }
+}
+@media (666px <= width <= 768px){
+    img{
+        width: 40vw;
+    }
+}
+@media (568 <= width <= 666px){
+    img{
+        width: 30vw;
+    }
+}
+@media (325px <= width <= 568px){
+    img{
+        width : 20vw;
+    }
+}
+@media (width <= 325px){
+    img{
+        width: 15vh;
+    }
+}
